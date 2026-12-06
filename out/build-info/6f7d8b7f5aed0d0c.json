@@ -1,0 +1,1 @@
+{"id":"6f7d8b7f5aed0d0c","source_id_to_path":{"0":"src/VulnerableVault.sol","1":"test/ExploitPoC.t.sol"},"language":"Solidity","source_edits":{"1":[{"start":484,"end":505,"len":217},{"start":1286,"end":1286,"len":1001}]}}

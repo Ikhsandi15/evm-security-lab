@@ -1,0 +1,1 @@
+{"abi":[{"type":"function","name":"deal","inputs":[{"name":"who","type":"address","internalType":"address"},{"name":"newBalance","type":"uint256","internalType":"uint256"}],"outputs":[],"stateMutability":"nonpayable"},{"type":"function","name":"prank","inputs":[{"name":"msgSender","type":"address","internalType":"address"}],"outputs":[],"stateMutability":"nonpayable"}],"id":1}
